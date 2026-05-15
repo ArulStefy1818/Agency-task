@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics | Stackly Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars" id="menuIcon"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly"></a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY ADMIN</h2>
+      <p>Analytics Dashboard</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="admin.html"><i class="fas fa-home"></i> Dashboard</a></li>
+      <li><a href="client.html"><i class="fas fa-users"></i> Clients</a></li>
+      <li><a href="team.html"><i class="fas fa-user-tie"></i> Team</a></li>
+      <li><a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a></li>
+      <li class="active"><a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+      <li><a href="revenue.html"><i class="fas fa-wallet"></i> Revenue</a></li>
+      <li><a href="setting.html"><i class="fas fa-cogs"></i> Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <span class="border-left"></span>
+      <span class="border-right"></span>
+      <span class="shine"></span>
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Analytics Overview</h1>
+        <p>Track performance, engagement, and business growth insights</p>
+      </div>
+
+      <div class="topbar-right">
+
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-users"></i>
+        <h3>12.5K</h3>
+        <p>Website Visitors</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-chart-line"></i>
+        <h3>68%</h3>
+        <p>Conversion Rate</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-bullseye"></i>
+        <h3>4.2K</h3>
+        <p>Leads Generated</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-ad"></i>
+        <h3>1.8K</h3>
+        <p>Ad Campaign Clicks</p>
+      </div>
+
+    </section>
+
+    <!-- ANALYTICS DETAILS -->
+    <section class="dashboard-grid">
+
+      <div class="panel reveal-left">
+        <h2>Traffic Sources</h2>
+        <ul>
+          <li>Organic Search - 45%</li>
+          <li>Social Media - 30%</li>
+          <li>Direct Traffic - 15%</li>
+          <li>Referral - 10%</li>
+        </ul>
+      </div>
+
+      <div class="panel reveal-right">
+        <h2>Performance Insights</h2>
+        <ul>
+          <li>User engagement increased by 28%</li>
+          <li>Bounce rate reduced by 12%</li>
+          <li>Mobile traffic dominates 62%</li>
+          <li>Ad ROI improved significantly</li>
+        </ul>
+      </div>
+
+      <div class="panel full-width reveal">
+        <h2>Growth Summary</h2>
+        <div class="services-grid">
+
+          <div class="service-card">
+            <i class="fas fa-arrow-up"></i>
+            <span>Revenue Growth</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-users"></i>
+            <span>User Growth</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-mobile-alt"></i>
+            <span>Mobile Traffic</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-globe"></i>
+            <span>Global Reach</span>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

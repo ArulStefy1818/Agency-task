@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings | Stackly Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="setting.css">
+</head>
+
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars" id="menuIcon"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly"></a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY ADMIN</h2>
+      <p>System Settings</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="admin.html"><i class="fas fa-home"></i> Dashboard</a></li>
+      <li><a href="client.html"><i class="fas fa-users"></i> Clients</a></li>
+      <li><a href="team.html"><i class="fas fa-user-tie"></i> Team</a></li>
+      <li><a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a></li>
+      <li><a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+      <li><a href="revenue.html"><i class="fas fa-wallet"></i> Revenue</a></li>
+      <li class="active"><a href="setting.html"><i class="fas fa-cogs"></i> Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <span class="border-left"></span>
+      <span class="border-right"></span>
+      <span class="shine"></span>
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Account Settings</h1>
+        <p>Manage your profile, security, and preferences</p>
+      </div>
+
+      <div class="topbar-right">
+
+        <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- SETTINGS FORM -->
+    <section class="dashboard-grid">
+
+      <div class="panel reveal-left">
+  <h2>Profile Settings</h2>
+
+  <form id="profileForm">
+
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label>Email</label>
+    <input type="email" id="profileEmail" placeholder="Enter your email">
+
+    <label>Phone</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+
+    <button type="button" onclick="saveProfile()">Save Changes</button>
+
+    <p class="msg" id="profileMsg"></p>
+
+  </form>
+</div>
+
+
+<div class="panel reveal-right">
+  <h2>Security Settings</h2>
+
+  <form id="passwordForm">
+
+    <label>Old Password</label>
+    <input type="password" id="oldPassword" placeholder="Enter old password">
+
+    <label>New Password</label>
+    <input type="password" id="newPassword" placeholder="Enter new password">
+
+    <label>Confirm Password</label>
+    <input type="password" id="confirmPassword" placeholder="Confirm password">
+
+    <button type="button" onclick="updatePassword()">Update Password</button>
+
+    <p class="msg" id="passwordMsg"></p>
+
+  </form>
+</div>
+      </div>
+ 
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

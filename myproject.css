@@ -1,0 +1,332 @@
+/* =========================
+   GLOBAL SECTION BACKGROUND
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+background:
+    radial-gradient(circle at top right, rgba(15, 15, 15, 0.12), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(7, 7, 7, 0.15), transparent 35%),
+    linear-gradient(135deg,var(--dark),#0e0d0d,var(--dark2));
+  color: white;
+}
+
+/* =========================
+   GRAPH DASHBOARD
+========================= */
+.graph-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 80px 20px 50px;
+}
+
+.graph-card {
+  background: rgba(173, 216, 230, 0.08);
+  border: 1px solid rgba(173, 216, 230, 0.15);
+  border-radius: 24px;
+  padding: 30px 25px;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  transition: all 0.4s ease;
+}
+
+.graph-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(135,206,250,0.25);
+}
+
+/* =========================
+   ICONS
+========================= */
+.graph-icon {
+  width: 75px;
+  height: 75px;
+  margin: auto;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: 0 0 18px rgba(173,216,230,0.25);
+}
+
+.graph-icon i {
+  font-size: 2.2rem;
+  color: white;
+}
+
+.total {
+  background: linear-gradient(135deg, #4facfe, #00c6ff);
+}
+
+.progress {
+  background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+}
+
+.completed {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* =========================
+   TEXT
+========================= */
+.graph-card h3 {
+  font-size: 3rem;
+  margin-bottom: 8px;
+  color: #dff6ff;
+}
+
+.graph-card p {
+  color: #b8dfff;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   BAR GRAPH
+========================= */
+.bar-chart {
+  width: 100%;
+  height: 14px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 20px;
+  width: 0;
+  animation-duration: 2s;
+  animation-fill-mode: forwards;
+}
+
+.total-bar {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  animation-name: totalLoad;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #3a7bd5, #00d2ff);
+  animation-name: progressLoad;
+}
+
+.completed-bar {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  animation-name: completedLoad;
+}
+
+@keyframes totalLoad {
+  from { width: 0; }
+  to { width: 88%; }
+}
+
+@keyframes progressLoad {
+  from { width: 0; }
+  to { width: 55%; }
+}
+
+@keyframes completedLoad {
+  from { width: 0; }
+  to { width: 95%; }
+}
+
+.percent {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #dff6ff;
+}
+
+/* =========================
+   WORKSPACE DASHBOARD
+========================= */
+.workspace-dashboard {
+  padding: 60px 20px 90px;
+}
+
+.dashboard-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.dashboard-heading h2 {
+  font-size: 3rem;
+  color: #dff6ff;
+  margin-bottom: 10px;
+}
+
+.dashboard-heading p {
+  color: #b8dfff;
+}
+
+/* =========================
+   GRID
+========================= */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+.workspace-card {
+  background: rgba(173,216,230,0.06);
+  border: 1px solid rgba(173,216,230,0.15);
+  border-radius: 24px;
+  padding: 28px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+  transition: all 0.4s ease;
+}
+
+.workspace-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(135,206,250,0.18);
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.card-header h3 {
+  color: #dff6ff;
+  font-size: 1.5rem;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status-badge {
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.live {
+  background: linear-gradient(135deg, #4facfe, #00c6ff);
+}
+
+.pending {
+  background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+}
+
+.success {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* =========================
+   TASK LIST
+========================= */
+.task-list,
+.approval-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-item,
+.approval-box {
+  display: flex;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  transition: 0.3s ease;
+}
+
+.task-item:hover,
+.approval-box:hover {
+  background: rgba(173,216,230,0.08);
+  transform: translateX(6px);
+}
+
+.task-dot {
+  width: 12px;
+  height: 12px;
+  background: #4facfe;
+  border-radius: 50%;
+  margin-top: 8px;
+  box-shadow: 0 0 12px rgba(79,172,254,0.6);
+}
+
+.task-item h4,
+.approval-box h4 {
+  color: #dff6ff;
+  margin: 0 0 4px;
+}
+
+.task-item p,
+.approval-box span {
+  color: #b8dfff;
+  font-size: 0.9rem;
+}
+
+/* =========================
+   PERFORMANCE
+========================= */
+.performance-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.metric-row label {
+  display: block;
+  margin-bottom: 8px;
+  color: #dff6ff;
+}
+
+.metric-bar {
+  width: 100%;
+  height: 14px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.metric-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  animation: metricLoad 2s ease;
+}
+
+@keyframes metricLoad {
+  from { width: 0; }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+  .graph-grid,
+  .workspace-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-heading h2 {
+    font-size: 2.2rem;
+  }
+
+  .graph-card h3 {
+    font-size: 2.4rem;
+  }
+
+  .workspace-card {
+    padding: 22px;
+  }
+}

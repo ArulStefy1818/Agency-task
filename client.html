@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clients | Stackly Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="client.css">
+</head>
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars" id="menuIcon"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly"></a>
+    </div>
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY ADMIN</h2>
+      <p>Agency Control Center</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><i class="fas fa-home"></i><a href="admin.html"> Dashboard</a></li>
+      <li class="active"><i class="fas fa-users"></i><a href="client.html"> Clients</a></li>
+      <li><i class="fas fa-user-tie"></i><a href="404.html"> Team</a></li>
+      <li><i class="fas fa-project-diagram"></i><a href="404.html"> Projects</a></li>
+      <li><i class="fas fa-chart-bar"></i><a href="404.html"> Analytics</a></li>
+      <li><i class="fas fa-wallet"></i><a href="404.html"> Revenue</a></li>
+      <li><i class="fas fa-cogs"></i><a href="404.html"> Settings</a></li>
+    </ul>
+
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <!-- Topbar -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Client Relationship Management</h1>
+        <p>Track customers, partnerships, and growth opportunities.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats -->
+     
+
+    <!-- Client Content -->
+    <section class="dashboard-grid">
+
+      <div class="panel full-width reveal">
+        <h2>Active Clients</h2>
+
+        <div class="clients-table">
+
+          <div class="client-row">
+            <div class="client-info">
+              <i class="fas fa-building"></i>
+              <div>
+                <h4>TechNova Solutions</h4>
+                <p>Enterprise Web Development</p>
+              </div>
+            </div>
+            <span class="status active-status">Active</span>
+          </div>
+
+          <div class="client-row">
+            <div class="client-info">
+              <i class="fas fa-chart-line"></i>
+              <div>
+                <h4>FinCore Global</h4>
+                <p>Marketing Strategy</p>
+              </div>
+            </div>
+            <span class="status pending-status">Pending</span>
+          </div>
+
+          <div class="client-row">
+            <div class="client-info">
+              <i class="fas fa-shopping-cart"></i>
+              <div>
+                <h4>RetailEdge</h4>
+                <p>E-Commerce Optimization</p>
+              </div>
+            </div>
+            <span class="status active-status">Active</span>
+          </div>
+
+          <div class="client-row">
+            <div class="client-info">
+              <i class="fas fa-hospital"></i>
+              <div>
+                <h4>MediCore</h4>
+                <p>Healthcare Campaign</p>
+              </div>
+            </div>
+            <span class="status review-status">Review</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="panel reveal-left">
+        <h2>Recent Updates</h2>
+        <ul>
+          <li>32 new clients added</li>
+          <li>12 contracts renewed</li>
+          <li>8 proposals pending approval</li>
+          <li>Global expansion +14%</li>
+        </ul>
+      </div>
+
+      <div class="panel reveal-right">
+        <h2>Priority Actions</h2>
+        <ul>
+          <li>Approve FinCore proposal</li>
+          <li>Review TechNova milestone</li>
+          <li>Schedule RetailEdge meeting</li>
+          <li>Send MediCore invoice</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

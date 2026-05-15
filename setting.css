@@ -1,0 +1,123 @@
+/* =========================
+   PANEL LAYOUT
+========================= */
+.panel {
+  background: #0f0f14;
+  border: 1px solid rgba(209,32,82,0.25);
+  border-radius: 14px;
+  padding: 25px;
+  color: white;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+.panel h2 {
+  color: #D12052;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   FORM STYLE
+========================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* INPUT */
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(209,32,82,0.3);
+  background: #0a0a0f;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #D12052;
+  box-shadow: 0 0 10px rgba(209,32,82,0.3);
+}
+
+/* BUTTON */
+button {
+  margin-top: 10px;
+  padding: 12px;
+  background: #D12052;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff2e6d;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   MESSAGE BOX
+========================= */
+.msg {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.success {
+  color: #00ff9d;
+}
+
+.error {
+  color: #ff4d6d;
+}
+
+/* =========================
+   SERVICES GRID
+========================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 15px;
+}
+
+.service-card {
+  background: #0a0a0f;
+  border: 1px solid rgba(209,32,82,0.2);
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.service-card i {
+  font-size: 20px;
+  color: #D12052;
+  margin-bottom: 8px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: #D12052;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:768px) {
+  .panel {
+    padding: 18px;
+  }
+
+  input {
+    font-size: 15px;
+  }
+}

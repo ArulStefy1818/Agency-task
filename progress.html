@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Tracking | Stackly Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- SAME DASHBOARD CSS -->
+  <link rel="stylesheet" href="customer.css">
+  <link rel="stylesheet" href="progress.css">
+</head>
+<body>
+
+<!-- MOBILE MENU TOGGLE -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li><a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a></li>
+
+      <li><a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a></li>
+
+      <li><a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a></li>
+
+      <li class="active">
+        <a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a>
+      </li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li><a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Project Progress Dashboard</h1>
+        <p>Monitor campaign growth, project milestones, deadlines, and performance metrics in real time.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- PROGRESS STATS -->
+    <section class="stats-grid">
+
+  <div class="card">
+    <div class="circle" data-value="14">
+      <svg>
+        <circle class="bg" cx="60" cy="60" r="50"></circle>
+        <circle class="progress" cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="number">14</div>
+    </div>
+    <p>Active Milestones</p>
+  </div>
+
+  <div class="card">
+    <div class="circle" data-value="76">
+      <svg>
+        <circle class="bg" cx="60" cy="60" r="50"></circle>
+        <circle class="progress" cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="number">76%</div>
+    </div>
+    <p>Overall Completion</p>
+  </div>
+
+  <div class="card">
+    <div class="circle" data-value="9">
+      <svg>
+        <circle class="bg" cx="60" cy="60" r="50"></circle>
+        <circle class="progress" cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="number">9</div>
+    </div>
+    <p>Completed Goals</p>
+  </div>
+
+  <div class="card">
+    <div class="circle" data-value="5">
+      <svg>
+        <circle class="bg" cx="60" cy="60" r="50"></circle>
+        <circle class="progress" cx="60" cy="60" r="50"></circle>
+      </svg>
+      <div class="number">5</div>
+    </div>
+    <p>Upcoming Deadlines</p>
+  </div>
+
+</section>
+
+<!-- PERFORMANCE RADIALS -->
+<section class="dashboard-grid">
+
+  <div class="panel">
+    <h2>Department Performance</h2>
+
+    <div class="radials">
+
+      <div class="radial" data-value="92">
+        <svg>
+          <circle class="bg" cx="70" cy="70" r="60"></circle>
+          <circle class="progress" cx="70" cy="70" r="60"></circle>
+        </svg>
+        <div class="text">Design<br><span>92%</span></div>
+      </div>
+
+      <div class="radial" data-value="87">
+        <svg>
+          <circle class="bg" cx="70" cy="70" r="60"></circle>
+          <circle class="progress" cx="70" cy="70" r="60"></circle>
+        </svg>
+        <div class="text">Dev<br><span>87%</span></div>
+      </div>
+
+      <div class="radial" data-value="84">
+        <svg>
+          <circle class="bg" cx="70" cy="70" r="60"></circle>
+          <circle class="progress" cx="70" cy="70" r="60"></circle>
+        </svg>
+        <div class="text">SEO<br><span>84%</span></div>
+      </div>
+
+      <div class="radial" data-value="79">
+        <svg>
+          <circle class="bg" cx="70" cy="70" r="60"></circle>
+          <circle class="progress" cx="70" cy="70" r="60"></circle>
+        </svg>
+        <div class="text">Marketing<br><span>79%</span></div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+  </main>
+
+</div>
+
+<!-- SAME DASHBOARD JS -->
+<script src="customer.js"></script>
+
+</body>
+</html>

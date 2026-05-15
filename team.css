@@ -1,0 +1,414 @@
+/* =========================================
+TEAM PAGE CSS | STACKLY AGENCY
+Mobile Responsive + Premium UI
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* =========================================
+MOBILE MENU
+========================================= */
+.menu-toggle {
+  display: none;
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 1200;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  border: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* =========================================
+LAYOUT
+========================================= */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+SIDEBAR
+========================================= */
+.sidebar {
+  width: 280px;
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(20px);
+  padding: 30px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  z-index: 1000;
+  transition: 0.4s ease;
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.logo-section img {
+  width: 85px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.logo-section h2 {
+  font-size: 1.4rem;
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.logo-section p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+NAVIGATION
+========================================= */
+.nav-links {
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 12px 0;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.nav-links li a {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.nav-links li i {
+  margin-right: 12px;
+}
+
+.nav-links li:hover,
+.nav-links li.active {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transform: translateX(6px);
+}
+
+/* =========================================
+LOGOUT BUTTON
+========================================= */
+.logout-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.logout-btn:hover {
+  transform: scale(1.03);
+}
+
+/* =========================================
+MAIN CONTENT
+========================================= */
+.main-content {
+  margin-left: 280px;
+  flex: 1;
+  padding: 35px;
+}
+
+/* =========================================
+TOPBAR
+========================================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 25px;
+  margin-bottom: 35px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+}
+
+.topbar-left h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.topbar-left p {
+  color: #cbd5e1;
+}
+
+.topbar-right {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.user-email-box {
+  background: rgba(59,130,246,0.15);
+  padding: 10px 18px;
+  border-radius: 12px;
+  color: #93c5fd;
+}
+
+.profile-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+}
+
+/* =========================================
+STATS GRID
+========================================= */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: rgba(255,255,255,0.06);
+  padding: 28px;
+  border-radius: 22px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card i {
+  font-size: 2rem;
+  color: #60a5fa;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 2rem;
+}
+
+.card p {
+  color: #cbd5e1;
+}
+
+/* =========================================
+DASHBOARD GRID
+========================================= */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+PANELS
+========================================= */
+.panel {
+  background: rgba(255,255,255,0.06);
+  padding: 28px;
+  border-radius: 24px;
+  backdrop-filter: blur(12px);
+}
+
+.panel h2 {
+  margin-bottom: 18px;
+  color: #60a5fa;
+}
+
+.panel ul {
+  list-style: none;
+}
+
+.panel ul li {
+  padding: 10px 0;
+  color: #dbeafe;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* =========================================
+TEAM MEMBERS GRID
+========================================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: rgba(255,255,255,0.05);
+  padding: 24px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card i {
+  font-size: 2rem;
+  color: #60a5fa;
+  margin-bottom: 12px;
+}
+
+.service-card span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.service-card p {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+SCROLL REVEAL
+========================================= */
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-zoom {
+  opacity: 0;
+  transition: all 0.8s ease;
+}
+
+.reveal {
+  transform: translateY(50px);
+}
+
+.reveal-left {
+  transform: translateX(-60px);
+}
+
+.reveal-right {
+  transform: translateX(60px);
+}
+
+.reveal-zoom {
+  transform: scale(0.8);
+}
+
+.reveal.active,
+.reveal-left.active,
+.reveal-right.active,
+.reveal-zoom.active {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+/* =========================================
+RESPONSIVE
+========================================= */
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .sidebar {
+    left: -100%;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 90px 20px 20px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .stats-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar-left h1 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 85px 15px 15px;
+  }
+
+  .card,
+  .panel,
+  .service-card {
+    padding: 20px;
+  }
+
+  .topbar {
+    padding: 20px;
+  }
+}

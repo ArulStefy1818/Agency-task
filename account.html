@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Settings | Stackly Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- SAME DASHBOARD CSS -->
+  <link rel="stylesheet" href="customer.css">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+<!-- MOBILE MENU TOGGLE -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <!-- LOGO -->
+     <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+    
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li><a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a></li>
+
+      <li><a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a></li>
+
+      <li><a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a></li>
+
+      <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li class="active">
+        <a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a>
+      </li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Account Settings</h1>
+        <p>Manage your profile, personal details, security preferences, subscriptions, and Stackly portal settings.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- ACCOUNT STATS -->
+    <section class="account-grid">
+
+  <!-- PROFILE INFO -->
+  <div class="panel reveal-left">
+    <h2>Profile Information</h2>
+
+    <div class="info">
+      <div><span>Name</span><p>Stackly Customer</p></div>
+      <div><span>Email</span><p>customer@stackly.com</p></div>
+      <div><span>Role</span><p>Premium User</p></div>
+      <div><span>Membership</span><p class="active">Active</p></div>
+      <div><span>Region</span><p>Global Access</p></div>
+    </div>
+  </div>
+
+  <!-- ACCOUNT HEALTH -->
+  <div class="panel reveal">
+
+    <h2>Account Health</h2>
+
+    <div class="progress-group">
+
+      <div class="progress-item">
+        <label>Profile Completion</label>
+        <div class="track"><div class="fill" data-value="95"></div></div>
+      </div>
+
+      <div class="progress-item">
+        <label>Security Strength</label>
+        <div class="track"><div class="fill" data-value="88"></div></div>
+      </div>
+
+      <div class="progress-item">
+        <label>Subscription Usage</label>
+        <div class="track"><div class="fill" data-value="79"></div></div>
+      </div>
+
+      <div class="progress-item">
+        <label>Preferences Setup</label>
+        <div class="track"><div class="fill" data-value="91"></div></div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  </main>
+
+</div>
+
+<!-- SAME DASHBOARD JS -->
+<script src="customer.js"></script>
+
+
+</body>
+</html>

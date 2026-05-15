@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Stackly Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars" id="menuIcon"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly"></a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY ADMIN</h2>
+      <p>Agency Control Center</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="admin.html"><i class="fas fa-home"></i> Dashboard</a></li>
+      <li><a href="client.html"><i class="fas fa-users"></i> Clients</a></li>
+      <li><a href="team.html"><i class="fas fa-user-tie"></i> Team</a></li>
+      <li class="active"><a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a></li>
+      <li><a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+      <li><a href="revenue.html"><i class="fas fa-wallet"></i> Revenue</a></li>
+      <li><a href="setting.html"><i class="fas fa-cogs"></i> Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <span class="border-left"></span>
+      <span class="border-right"></span>
+      <span class="shine"></span>
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Project Management</h1>
+        <p>Track, manage and monitor all agency projects</p>
+      </div>
+
+      <div class="topbar-right">
+
+        <!-- EMAIL -->
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="profile-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-folder"></i>
+        <h3>320</h3>
+        <p>Total Projects</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-spinner"></i>
+        <h3>45</h3>
+        <p>Ongoing</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-check"></i>
+        <h3>210</h3>
+        <p>Completed</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-clock"></i>
+        <h3>65</h3>
+        <p>Pending</p>
+      </div>
+
+    </section>
+
+    <!-- CONTENT -->
+    <section class="dashboard-grid">
+
+      <div class="panel reveal-left">
+        <h2>Active Projects</h2>
+        <ul>
+          <li>E-Commerce Platform Development</li>
+          <li>Corporate Branding Website</li>
+          <li>Mobile App UI Design</li>
+          <li>Marketing Automation System</li>
+        </ul>
+      </div>
+
+      <div class="panel reveal-right">
+        <h2>Project Updates</h2>
+        <ul>
+          <li>UI design approval completed</li>
+          <li>Backend API integration in progress</li>
+          <li>Client feedback review ongoing</li>
+          <li>Testing phase scheduled</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

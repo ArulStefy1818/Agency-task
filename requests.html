@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Requests | Stackly Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- SAME DASHBOARD CSS -->
+  <link rel="stylesheet" href="customer.css">
+  <link rel="stylesheet" href="request.css">
+</head>
+<body>
+
+<!-- MOBILE MENU TOGGLE -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li><a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a></li>
+
+      <li class="active">
+        <a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a>
+      </li>
+
+      <li><a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a></li>
+
+      <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li><a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Creative Requests Hub</h1>
+        <p>Submit, manage, and track all your design, branding, and marketing requests with Stackly Agency.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- REQUEST STATS -->
+    <!-- =========================
+     MODERN REQUEST COMMAND CENTER
+     (NO BOX LAYOUT / TIMELINE STYLE)
+========================= -->
+<section class="request-hub">
+
+  <!-- HEADER -->
+  <div class="request-header reveal-top">
+    <h2>Creative Request Command Center</h2>
+    <p>Track workflow, monitor activity, and manage design operations efficiently</p>
+  </div>
+
+  <!-- LIVE REQUEST FLOW -->
+  <div class="request-stream">
+
+    <div class="stream-item reveal-left">
+      <div class="stream-icon total">
+        <i class="fas fa-paper-plane"></i>
+      </div>
+      <div class="stream-content">
+        <h3>32 Active Client Requests</h3>
+        <p>All submitted creative, branding, SEO, and digital asset requests currently in system.</p>
+      </div>
+      <span class="stream-value">32</span>
+    </div>
+
+    <div class="stream-item reveal-right">
+      <div class="stream-icon ongoing">
+        <i class="fas fa-spinner"></i>
+      </div>
+      <div class="stream-content">
+        <h3>8 Projects In Execution</h3>
+        <p>Currently being processed by design, strategy, and creative production teams.</p>
+      </div>
+      <span class="stream-value">08</span>
+    </div>
+
+    <div class="stream-item reveal-left">
+      <div class="stream-icon completed">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <div class="stream-content">
+        <h3>24 Successfully Delivered</h3>
+        <p>Completed and approved client projects with finalized deliverables.</p>
+      </div>
+      <span class="stream-value">24</span>
+    </div>
+
+    <div class="stream-item reveal-right">
+      <div class="stream-icon review">
+        <i class="fas fa-clock"></i>
+      </div>
+      <div class="stream-content">
+        <h3>4 Awaiting Review</h3>
+        <p>Pending stakeholder confirmation or client feedback for final deployment.</p>
+      </div>
+      <span class="stream-value">04</span>
+    </div>
+
+  </div>
+
+  <!-- CREATIVE DEPARTMENTS -->
+  <div class="department-section reveal">
+
+    <h2>Department Workflow Performance</h2>
+
+    <div class="department-row reveal-left">
+      <span>Graphic Design</span>
+      <div class="line-progress"><div class="line-fill" style="width:95%;"></div></div>
+      <strong>95%</strong>
+    </div>
+
+    <div class="department-row reveal-right">
+      <span>UI / UX Systems</span>
+      <div class="line-progress"><div class="line-fill" style="width:82%;"></div></div>
+      <strong>82%</strong>
+    </div>
+
+    <div class="department-row reveal-left">
+      <span>Brand Strategy</span>
+      <div class="line-progress"><div class="line-fill" style="width:88%;"></div></div>
+      <strong>88%</strong>
+    </div>
+
+    <div class="department-row reveal-right">
+      <span>Marketing Creatives</span>
+      <div class="line-progress"><div class="line-fill" style="width:78%;"></div></div>
+      <strong>78%</strong>
+    </div>
+
+  </div>
+
+  <!-- REQUEST CHANNELS -->
+  <div class="request-categories">
+
+    <div class="category-column reveal-zoom">
+      <h3>Incoming Requests</h3>
+      <p>Website Design Development</p>
+      <p>SEO Growth Campaign Assets</p>
+      <p>Brand Identity Systems</p>
+      <p>Ad Creative Production</p>
+      <p>Packaging Design Concepts</p>
+    </div>
+
+    <div class="category-column reveal-zoom">
+      <h3>Priority Queue</h3>
+      <p>Launch Campaign Graphics</p>
+      <p>Corporate Homepage Redesign</p>
+      <p>Urgent Branding Kit</p>
+      <p>Seasonal Media Assets</p>
+      <p>Paid Ad Conversion Visuals</p>
+    </div>
+
+    <div class="category-column reveal-zoom">
+      <h3>Delivery Schedule</h3>
+      <p>Today Deliverables — 65%</p>
+      <p>This Week Completion — 84%</p>
+      <p>This Month Pipeline — 91%</p>
+    </div>
+
+  </div>
+
+</section>
+
+   </main>
+
+</div>
+
+<!-- SAME DASHBOARD JS -->
+<script src="customer.js"></script>
+
+</body>
+</html>

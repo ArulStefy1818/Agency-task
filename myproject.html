@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects | Stackly Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- SAME CSS -->
+  <link rel="stylesheet" href="customer.css">
+  <link rel="stylesheet" href="myproject.css">
+</head>
+<body>
+
+<!-- MOBILE TOGGLE -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <!-- LOGO -->
+     <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li class="active">
+        <a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a>
+      </li>
+
+      <li><a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a></li>
+
+      <li><a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a></li>
+
+      <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li><a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+
+      <div class="topbar-left">
+        <h1>Welcome to Your Projects</h1>
+        <p>Track your active, pending, and completed projects with Stackly Agency.</p>
+      </div>
+
+      <div class="topbar-right">
+
+        <!-- SAME LOGIN EMAIL -->
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+
+      </div>
+
+    </header>
+
+    <!-- PROJECT STATS -->
+    <!-- =========================
+     ADVANCED STATS SECTION HTML
+========================= -->
+<section class="stats-section">
+  <div class="stats-bg"></div>
+
+   
+ <!-- =========================
+     GRAPH STYLE STATS SECTION
+========================= -->
+<section class="stats-dashboard">
+   
+
+  <div class="graph-grid">
+
+    <!-- TOTAL PROJECTS -->
+    <div class="graph-card">
+      <div class="graph-icon total">
+        <i class="fas fa-folder-open"></i>
+      </div>
+      <h3>14</h3>
+      <p>Total Projects</p>
+
+      <div class="bar-chart">
+        <div class="bar-fill total-bar"></div>
+      </div>
+
+      <span class="percent">88%</span>
+    </div>
+
+    <!-- IN PROGRESS -->
+    <div class="graph-card">
+      <div class="graph-icon progress">
+        <i class="fas fa-spinner"></i>
+      </div>
+      <h3>5</h3>
+      <p>In Progress</p>
+
+      <div class="bar-chart">
+        <div class="bar-fill progress-bar"></div>
+      </div>
+
+      <span class="percent">55%</span>
+    </div>
+
+    <!-- COMPLETED -->
+    <div class="graph-card">
+      <div class="graph-icon completed">
+        <i class="fas fa-check-circle"></i>
+      </div>
+      <h3>9</h3>
+      <p>Completed</p>
+
+      <div class="bar-chart">
+        <div class="bar-fill completed-bar"></div>
+      </div>
+
+      <span class="percent">95%</span>
+    </div>
+
+  </div>
+</section>
+
+    <!-- PROJECT PANELS -->
+    <!-- =========================
+     NEXT-GEN BUSINESS DASHBOARD
+========================= -->
+<section class="workspace-dashboard">
+
+  <div class="dashboard-heading">
+    <h2>Operational Dashboard</h2>
+    <p>Monitor projects, approvals, and strategic performance metrics</p>
+  </div>
+
+  <div class="workspace-grid">
+
+    <!-- PROJECT PIPELINE -->
+    <div class="workspace-card projects-card">
+      <div class="card-header">
+        <h3>Project Pipeline</h3>
+        <span class="status-badge live">LIVE</span>
+      </div>
+
+      <div class="task-list">
+        <div class="task-item">
+          <span class="task-dot"></span>
+          <div>
+            <h4>Corporate Website Redesign</h4>
+            <p>UI/UX modernization in progress</p>
+          </div>
+        </div>
+
+        <div class="task-item">
+          <span class="task-dot"></span>
+          <div>
+            <h4>SEO Growth Campaign</h4>
+            <p>Search visibility expansion</p>
+          </div>
+        </div>
+
+        <div class="task-item">
+          <span class="task-dot"></span>
+          <div>
+            <h4>Brand Identity Package</h4>
+            <p>Creative asset production</p>
+          </div>
+        </div>
+
+        <div class="task-item">
+          <span class="task-dot"></span>
+          <div>
+            <h4>Social Media Ad Design</h4>
+            <p>Performance ad creatives</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- APPROVAL CENTER -->
+    <div class="workspace-card approval-card">
+      <div class="card-header">
+        <h3>Approval Center</h3>
+        <span class="status-badge pending">3 Pending</span>
+      </div>
+
+      <div class="approval-stack">
+        <div class="approval-box">
+          <h4>Landing Page Final Review</h4>
+          <span>92% Ready</span>
+        </div>
+
+        <div class="approval-box">
+          <h4>Content Marketing Strategy</h4>
+          <span>Under Evaluation</span>
+        </div>
+
+        <div class="approval-box">
+          <h4>UI Design Prototype</h4>
+          <span>Awaiting Approval</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PERFORMANCE -->
+    <div class="workspace-card performance-card">
+      <div class="card-header">
+        <h3>Performance Matrix</h3>
+        <span class="status-badge success">High Output</span>
+      </div>
+
+      <div class="metric-row">
+        <label>Website Design</label>
+        <div class="metric-bar"><span style="width:92%;"></span></div>
+      </div>
+
+      <div class="metric-row">
+        <label>Marketing</label>
+        <div class="metric-bar"><span style="width:74%;"></span></div>
+      </div>
+
+      <div class="metric-row">
+        <label>SEO</label>
+        <div class="metric-bar"><span style="width:88%;"></span></div>
+      </div>
+
+      <div class="metric-row">
+        <label>Branding</label>
+        <div class="metric-bar"><span style="width:80%;"></span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+</div>
+
+<!-- SAME JS -->
+<script src="customer.js"></script>
+
+</body>
+</html>

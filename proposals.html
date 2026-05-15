@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposals | Stackly Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- SAME DASHBOARD CSS -->
+  <link rel="stylesheet" href="customer.css">
+  <link rel="stylesheet" href="propose.css">
+</head>
+<body>
+
+<!-- MOBILE MENU TOGGLE -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <!-- NAVIGATION -->
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li><a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a></li>
+
+      <li><a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a></li>
+
+      <li class="active">
+        <a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a>
+      </li>
+
+      <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li><a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Business Proposals Center</h1>
+        <p>Review, approve, and manage project proposals, contracts, and strategic plans from Stackly Agency.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- PROPOSAL STATS -->
+     
+    <!-- PROPOSAL PANELS -->
+    <!-- =========================
+     DASHBOARD GRID HTML
+========================= -->
+<section class="dashboard-grid">
+
+  <!-- RECENT PROPOSALS -->
+  <div class="panel slide-left">
+    <h2>Recent Proposals</h2>
+    <ul>
+      <li>Corporate website redesign proposal</li>
+      <li>SEO premium growth strategy</li>
+      <li>Brand identity transformation package</li>
+      <li>Social media expansion campaign</li>
+      <li>Annual digital marketing strategy</li>
+    </ul>
+  </div>
+
+  <!-- ACTION REQUIRED -->
+  <div class="panel slide-right">
+    <h2>Approval Needed</h2>
+    <ul>
+      <li>Homepage redesign contract</li>
+      <li>Marketing retainer agreement</li>
+      <li>SEO optimization proposal</li>
+      <li>Brand strategy presentation</li>
+    </ul>
+  </div>
+
+  <!-- APPROVAL STATUS -->
+  <div class="panel fade-up">
+    <h2>Proposal Progress</h2>
+
+    <div class="chart">
+
+      <div class="bar zoom-in">
+        <span>Website Strategy</span>
+        <div class="bar-line">
+          <div class="fill" data-value="92"></div>
+        </div>
+      </div>
+
+      <div class="bar zoom-in">
+        <span>SEO Proposal</span>
+        <div class="bar-line">
+          <div class="fill" data-value="84"></div>
+        </div>
+      </div>
+
+      <div class="bar zoom-in">
+        <span>Branding Plan</span>
+        <div class="bar-line">
+          <div class="fill" data-value="88"></div>
+        </div>
+      </div>
+
+      <div class="bar zoom-in">
+        <span>Marketing Strategy</span>
+        <div class="bar-line">
+          <div class="fill" data-value="79"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTRACT DOCUMENTS -->
+  <div class="panel rotate-in">
+    <h2>Contract Documents</h2>
+    <ul>
+      <li>Digital service agreement</li>
+      <li>Brand strategy contract</li>
+      <li>Creative campaign proposal</li>
+      <li>SEO monthly retainer</li>
+      <li>Social media package</li>
+    </ul>
+  </div>
+
+</section>
+
+  </main>
+
+</div>
+
+<!-- SAME DASHBOARD JS -->
+<script src="customer.js"></script>
+
+</body>
+</html>

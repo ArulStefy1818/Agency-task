@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revenue | Stackly Agency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars" id="menuIcon"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly"></a>
+    </div>
+
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY ADMIN</h2>
+      <p>Revenue Dashboard</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="admin.html"><i class="fas fa-home"></i> Dashboard</a></li>
+      <li><a href="client.html"><i class="fas fa-users"></i> Clients</a></li>
+      <li><a href="team.html"><i class="fas fa-user-tie"></i> Team</a></li>
+      <li><a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a></li>
+      <li><a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a></li>
+      <li class="active"><a href="revenue.html"><i class="fas fa-wallet"></i> Revenue</a></li>
+      <li><a href="setting.html"><i class="fas fa-cogs"></i> Settings</a></li>
+    </ul>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" id="logoutBtn">
+      <span class="border-left"></span>
+      <span class="border-right"></span>
+      <span class="shine"></span>
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Revenue Overview</h1>
+        <p>Track earnings, profits, and financial performance</p>
+      </div>
+
+      <div class="topbar-right">
+
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+          <i class="fas fa-user-shield"></i>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- REVENUE CARDS -->
+    <section class="stats-grid">
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-dollar-sign"></i>
+        <h3>$125,000</h3>
+        <p>Total Revenue</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-chart-line"></i>
+        <h3>$42,500</h3>
+        <p>Monthly Income</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-wallet"></i>
+        <h3>$18,200</h3>
+        <p>Pending Payments</p>
+      </div>
+
+      <div class="card reveal-zoom">
+        <i class="fas fa-hand-holding-usd"></i>
+        <h3>$96,800</h3>
+        <p>Net Profit</p>
+      </div>
+
+    </section>
+
+    <!-- REVENUE DETAILS -->
+    <section class="dashboard-grid">
+
+      <div class="panel reveal-left">
+        <h2>Income Sources</h2>
+        <ul>
+          <li>Web Development Projects - 45%</li>
+          <li>UI/UX Design Services - 25%</li>
+          <li>Marketing Campaigns - 20%</li>
+          <li>Consulting Services - 10%</li>
+        </ul>
+      </div>
+
+      <div class="panel reveal-right">
+        <h2>Expense Report</h2>
+        <ul>
+          <li>Employee Salaries - 40%</li>
+          <li>Software Tools - 15%</li>
+          <li>Marketing Ads - 25%</li>
+          <li>Operations - 20%</li>
+        </ul>
+      </div>
+
+      <div class="panel full-width reveal">
+        <h2>Financial Summary</h2>
+        <div class="services-grid">
+
+          <div class="service-card">
+            <i class="fas fa-arrow-up"></i>
+            <span>Revenue Growth +28%</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-arrow-down"></i>
+            <span>Expense Reduced 12%</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-coins"></i>
+            <span>Profit Increased</span>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-chart-pie"></i>
+            <span>Stable Cash Flow</span>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

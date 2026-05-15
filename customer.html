@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard | Stackly Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="customer.css">
+</head>
+<body>
+
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <a href="customer.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+      </a>
+    </div>
+    <div class="logo-section">
+      <img src="image2.webp" alt="Stackly Logo">
+      <h2>STACKLY</h2>
+      <p>Customer Portal</p>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="customer.html"><i class="fas fa-home"></i> Dashboard</a></li>
+
+      <li><a href="myproject.html"><i class="fas fa-briefcase"></i> My Projects</a></li>
+
+      <li><a href="requests.html"><i class="fas fa-paint-brush"></i> Creative Requests</a></li>
+
+      <li><a href="proposals.html"><i class="fas fa-file-signature"></i> Proposals</a></li>
+
+      <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+
+      <li><a href="notification.html"><i class="fas fa-bell"></i> Notifications</a></li>
+
+      <li class="active">
+        <a href="account.html"><i class="fas fa-user-cog"></i> Account Settings</a>
+      </li>
+    </ul>
+
+    <button class="logout-btn" id="logoutBtn">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <!-- Header -->
+    <header class="topbar reveal">
+      <div class="topbar-left">
+        <h1>Welcome to Your Creative Workspace</h1>
+        <p>Manage projects, track progress, and collaborate with Stackly Agency.</p>
+      </div>
+
+      <div class="topbar-right">
+        <div class="user-email-box">
+          <i class="fas fa-envelope"></i>
+          <span id="userEmail"></span>
+        </div>
+
+        <div class="profile-icon">
+            <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats -->
+    <section class="stats-grid">
+      <div class="card reveal-zoom delay-1">
+        <span class="border-left"></span>
+        <span class="border-right"></span>
+        <i class="fas fa-layer-group"></i>
+        <h3>14</h3>
+        <p>Active Projects</p>
+      </div>
+
+      <div class="card reveal-zoom delay-2">
+        <span class="border-left"></span>
+        <span class="border-right"></span>
+        <i class="fas fa-check-circle"></i>
+        <h3>9</h3>
+        <p>Completed Campaigns</p>
+      </div>
+
+      <div class="card reveal-zoom delay-3">
+        <span class="border-left"></span>
+        <span class="border-right"></span>
+        <i class="fas fa-clock"></i>
+        <h3>5</h3>
+        <p>Pending Reviews</p>
+      </div>
+
+      <div class="card reveal-zoom delay-4">
+        <span class="border-left"></span>
+        <span class="border-right"></span>
+        <i class="fas fa-comments"></i>
+        <h3>28</h3>
+        <p>Agency Messages</p>
+      </div>
+    </section>
+
+    <!-- Main Sections -->
+    <section class="dashboard-grid">
+
+      <div class="panel reveal-left">
+        <h2>Recent Project Updates</h2>
+        <ul>
+          <li>Brand identity package submitted for review</li>
+          <li>Website homepage redesign approved</li>
+          <li>SEO growth strategy launched</li>
+          <li>Social campaign analytics updated</li>
+        </ul>
+      </div>
+
+       
+
+      <div class="panel reveal">
+  <h2>Performance Overview</h2>
+
+  <div class="chart">
+    
+    <div class="bar">
+      <span>Design</span>
+      <div class="bar-line"><div class="fill" data-value="90"></div></div>
+    </div>
+
+    <div class="bar">
+      <span>Development</span>
+      <div class="bar-line"><div class="fill" data-value="75"></div></div>
+    </div>
+
+    <div class="bar">
+      <span>Marketing</span>
+      <div class="bar-line"><div class="fill" data-value="60"></div></div>
+    </div>
+
+    <div class="bar">
+      <span>SEO</span>
+      <div class="bar-line"><div class="fill" data-value="85"></div></div>
+    </div>
+
+  </div>
+</div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="customer.js"></script>
+</body>
+</html>
